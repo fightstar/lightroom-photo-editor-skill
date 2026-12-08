@@ -46,7 +46,7 @@ Select the photos in Lightroom Classic and ask your agent to use the skill:
 - "Give the forest photos a moody look."
 - "Edit the selected mountain panoramas."
 - "Match the colors and tones of the attached reference image."
-- "Обработай все выделенные фотографии."
+- "Edit all selected photos."
 
 In Codex, explicitly invoke the skill using `$lightroom-photo-editor`.
 
